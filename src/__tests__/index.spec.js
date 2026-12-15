@@ -71,5 +71,14 @@ describe('stylelint-config', () => {
 
       expect(rulesOf(result)).not.toContain('at-rule-prelude-no-invalid')
     })
+
+    it('accepts the functions Tailwind replaces at build time, and still flags an unknown value', async () => {
+      // The grammar of a CSS property names neither function, so each one reads as an unknown value.
+      const tailwind = await lint('.a {\n  color: --alpha(#ffffff / 50%);\n  margin: --spacing(4);\n}\n')
+      const unknown = await lint('.a {\n  margin: red;\n}\n')
+
+      expect(rulesOf(tailwind)).toEqual([])
+      expect(rulesOf(unknown)).toEqual(['declaration-property-value-no-unknown'])
+    })
   })
 })

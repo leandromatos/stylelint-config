@@ -18,6 +18,9 @@ import * as postcssStyledSyntax from 'postcss-styled-syntax'
  * css-tree checks every `@apply` against that grammar, so Tailwind's list of classes reads as an
  * invalid prelude.
  *
+ * `declaration-property-value-no-unknown` skips a value that calls `--alpha()` or `--spacing()`,
+ * the functions Tailwind replaces at build time, since no CSS property names them in its grammar.
+ *
  * @type {import('stylelint').Config}
  */
 const config = {
@@ -31,6 +34,7 @@ const config = {
     'color-hex-length': 'long',
     'custom-property-empty-line-before': null,
     'declaration-block-no-redundant-longhand-properties': null,
+    'declaration-property-value-no-unknown': [true, { ignoreProperties: { '/.+/': ['/--(?:alpha|spacing)\\(/'] } }],
     'font-family-name-quotes': 'always-where-recommended',
     'hue-degree-notation': null,
     'keyframes-name-pattern': null,
