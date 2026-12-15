@@ -53,9 +53,9 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "postcss": "^8.5.28",
+    "postcss": "^8.5.35",
     "postcss-scss": "^4.0.9",
-    "postcss-styled-syntax": "^0.7.2",
+    "postcss-styled-syntax": "^0.7.4",
     "stylelint-config-recommended": "^18.0.0",
     "stylelint-config-recommended-scss": "^17.0.1",
     "stylelint-config-tailwindcss": "^1.0.1"
@@ -66,22 +66,22 @@
   "engines": {
     "node": ">=22.12.0"
   },
-  "packageManager": "pnpm@12.6.0",
+  "packageManager": "pnpm@12.29.0",
   "devDependencies": {
-    "@commitlint/cli": "^21.2.3",
-    "@leandromatos/commitlint-config": "^1.1.1",
-    "@leandromatos/eslint-config": "^4.0.0",
-    "@leandromatos/prettier-config": "^2.1.1",
-    "@vitest/coverage-v8": "^5.0.1",
-    "@vitest/ui": "^5.0.1",
+    "@commitlint/cli": "^21.3.0",
+    "@leandromatos/commitlint-config": "^1.1.3",
+    "@leandromatos/eslint-config": "^9.0.0",
+    "@leandromatos/prettier-config": "^2.2.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
     "bats": "^1.13.0",
-    "eslint": "^10.11.0",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
-    "markdownlint-cli2": "^0.23.3",
-    "prettier": "^3.9.9",
-    "stylelint": "^17.15.0",
+    "lint-staged": "^17.7.0",
+    "markdownlint-cli2": "^0.24.2",
+    "prettier": "^3.10.3",
+    "stylelint": "^17.16.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.2"
   }
 }
