@@ -56,15 +56,15 @@
     "postcss": "^8.5.35",
     "postcss-scss": "^4.0.9",
     "postcss-styled-syntax": "^0.7.4",
-    "stylelint-config-recommended": "^18.0.0",
-    "stylelint-config-recommended-scss": "^17.0.1",
+    "stylelint-config-recommended": "^19.1.0",
+    "stylelint-config-recommended-scss": "^18.0.0",
     "stylelint-config-tailwindcss": "^1.0.1"
   },
   "peerDependencies": {
-    "stylelint": ">=16"
+    "stylelint": ">=18"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "packageManager": "pnpm@12.29.0",
   "devDependencies": {
@@ -80,7 +80,7 @@
     "lint-staged": "^17.7.0",
     "markdownlint-cli2": "^0.24.2",
     "prettier": "^3.10.3",
-    "stylelint": "^17.16.0",
+    "stylelint": "^18.2.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }

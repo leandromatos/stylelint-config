@@ -6,7 +6,7 @@ Personal [Stylelint](https://stylelint.io) configuration: the recommended rules 
 
 - **One linter config, every project.** A single source of truth for Stylelint rules, so style linting never drifts between repositories.
 - **SCSS, CSS-in-JS, and Tailwind.** The recommended rules plus the syntaxes and configs for `.scss`, styled-components, and Tailwind, wired through per-file overrides.
-- **ESM, Stylelint 16+.** Ships as an ES module against the Stylelint majors the peer range accepts.
+- **ESM, Stylelint 18+.** Ships as an ES module against the Stylelint majors the peer range accepts.
 - **Typed.** Publishes type declarations, so importing it from TypeScript gives you a checked `Config` instead of an implicit `any`.
 - **Reference by string.** Extend the package name; there is no rule body to copy.
 - **Signal over noise.** Keeps the rules that catch real problems and turns off the notation and vendor-prefix rules that only add friction.
@@ -30,9 +30,9 @@ Install Stylelint and the config as dev dependencies:
 yarn add --dev stylelint @leandromatos/stylelint-config
 ```
 
-Stylelint `>= 16` is a peer dependency, so you bring your own. The SCSS, Tailwind, and PostCSS syntax packages ship with the config.
+Stylelint `>= 18` is a peer dependency, so you bring your own. The SCSS, Tailwind, and PostCSS syntax packages ship with the config.
 
-Node `>= 22.12.0` is required.
+Node `^22.22.2`, `^24.15.0` or `>= 26` is required, the range Stylelint 18 declares.
 
 ## 🚀 Quick Start
 
@@ -103,7 +103,7 @@ To change a rule, extend the config and add your own `rules` after it:
 
 ## 🏷️ Versioning
 
-Semver, published to npm. The peer range is Stylelint `>= 16` on Node `>= 22.12.0`; a Stylelint major that changes rule behavior ships as a major here too. Snapshots publish to the `snapshot` dist-tag as `X.Y.Z-snapshot.YYYYMMDD.N`; stable releases go to `latest`.
+Semver, published to npm. The peer range is Stylelint `>= 18`, on the Node versions Stylelint 18 runs on; a Stylelint major that changes rule behavior ships as a major here too. Snapshots publish to the `snapshot` dist-tag as `X.Y.Z-snapshot.YYYYMMDD.N`; stable releases go to `latest`.
 
 ## 🤝 Contributing
 
